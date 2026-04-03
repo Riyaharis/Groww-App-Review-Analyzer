@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-family: 'Inter', system-ui, sans-serif; }
+  body { @apply bg-[#F5F5F5] text-[#0D0D0D] antialiased m-0; }
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-thumb { @apply bg-gray-300 rounded-full; }
+}
+
+@layer components {
+  .card { @apply bg-white rounded-2xl border border-gray-100; }
+
+  .btn-green {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-[#00C805] hover:bg-[#00b004]
+           text-black font-bold text-sm rounded-xl transition-all duration-150
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-black {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-[#0D0D0D] hover:bg-[#222]
+           text-white font-bold text-sm rounded-xl transition-all duration-150
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-white hover:bg-gray-50
+           text-[#0D0D0D] font-bold text-sm rounded-xl border border-gray-200
+           transition-all duration-150 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .badge { @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold; }
+  .badge-green { @apply badge bg-[#00C805]/10 text-[#007803]; }
+  .badge-blue  { @apply badge bg-blue-50 text-blue-700; }
+  .badge-red   { @apply badge bg-red-50 text-red-600; }
+  .badge-gray  { @apply badge bg-gray-100 text-gray-600; }
+
+  .stat-num   { @apply text-5xl font-black tracking-tight leading-none text-[#0D0D0D]; }
+  .stat-label { @apply text-xs font-semibold uppercase tracking-widest text-gray-400 mt-2; }
+}
+
+.note-body h1, .note-body h2, .note-body h3 { font-weight: 800; color: #0D0D0D; margin: 0.75rem 0 0.25rem; }
+.note-body p  { color: #555; line-height: 1.7; margin-bottom: 0.5rem; }
+.note-body ul { padding-left: 1.25rem; color: #555; }
+.note-body li { margin-bottom: 0.25rem; }
+.note-body strong { color: #0D0D0D; }

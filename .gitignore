@@ -1,0 +1,32 @@
+# Secrets
+.env
+
+# Raw review data (may contain unredacted content)
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Output (generated at runtime)
+output/
+
+# Node (Phase 6)
+node_modules/
+phase6_frontend/ui/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+=0.7.0
+uvicorn.log
+.pytest_cache/
+*.jpg
+*.png

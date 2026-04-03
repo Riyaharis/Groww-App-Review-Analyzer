@@ -1,0 +1,10 @@
+[
+  {"rating": 5, "text": "Best investment app in India very smooth and fast always", "date": "2026-02-15", "source": "playstore"},
+  {"rating": 1, "text": "App keeps crashing every time I open the portfolio screen", "date": "2026-02-20", "source": "playstore"},
+  {"rating": 2, "text": "OTP never arrives and login is completely broken for me", "date": "2026-03-01", "source": "playstore"},
+  {"rating": 4, "text": "SIP feature works great and the interface is very intuitive", "date": "2026-02-28", "source": "playstore"},
+  {"rating": 3, "text": "Average performance but customer support takes days to respond", "date": "2026-03-05", "source": "playstore"},
+  {"rating": 1, "text": "Withdrawal stuck for five days with no update from support team", "date": "2026-03-08", "source": "playstore"},
+  {"rating": 5, "text": "Portfolio tracking is accurate and the returns dashboard is beautiful", "date": "2026-02-22", "source": "appstore"},
+  {"rating": 2, "text": "App freezes on the mutual fund detail page every single time", "date": "2026-03-10", "source": "playstore"}
+]
